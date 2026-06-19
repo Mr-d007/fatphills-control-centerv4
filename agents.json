@@ -1,0 +1,9 @@
+{
+  "agents": [
+    {"name": "Kassa Agent", "purpose": "Analyseert OneSix en Arcelec omzetdata"},
+    {"name": "Upsell Agent", "purpose": "Vindt menu-upgrade en extra verkoopkansen"},
+    {"name": "Rooster Agent", "purpose": "Vergelijkt omzetdruk met Shiftbase uren"},
+    {"name": "Dagrapport Agent", "purpose": "Maakt een dagelijks managementrapport"},
+    {"name": "Locatie Agent", "purpose": "Vergelijkt Amstel en Gorinchem"}
+  ]
+}

@@ -1,0 +1,16 @@
+WEL uploaden naar GitHub:
+- app.py
+- requirements.txt
+- README.md
+- agents.json
+- WAT_UPLOADEN.txt
+- .streamlit map
+- samples map, optioneel
+
+NIET uploaden naar GitHub:
+- echte OneSix data
+- echte Arcelec data
+- echte Shiftbase data
+- API tokens
+- .env bestanden
+- het zip-bestand zelf
